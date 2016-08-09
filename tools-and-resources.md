@@ -9,16 +9,13 @@
 
 * ontologies selected manually for NCBO Annotator
     * acronym": "ICD10",
-"name": "International Classification of Diseases, Version 10",
-"summaryOnly": false,
-"ontologyType": "http://data.bioontology.org/ontology_types/ONTOLOGY"
+"name": "International Classification of Diseases, Version 10"
     * "acronym": "PDON",
-"name": "Parkinson's Disease Ontology",
-"ontologyType": "http://data.bioontology.org/ontology_types/ONTOLOGY"
+"name": "Parkinson's Disease Ontology"
    * acronym": "DOID",
-"name": "Human Disease Ontology",
-"ontologyType": "http://data.bioontology.org/ontology_types/ONTOLOGY"
+"name": "Human Disease Ontology"
   * "acronym": "ADO",
-"name": "Alzheimer's disease ontology",
-"ontologyType": "http://data.bioontology.org/ontology_types/ONTOLOGY"
+"name": "Alzheimer's disease ontology"
+  * "acronym": "FMA",
+"name": "Foundational Model of Anatomy"
    

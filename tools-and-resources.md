@@ -6,3 +6,19 @@
 * Ontologies / Vocabularies
   * FMA - [http://si.washington.edu/content/accessing-fma-ontology](http://si.washington.edu/content/accessing-fma-ontology)
   * complementary brain regions - [here](https://github.com/Honghan/psychometric_neuroatonomy/blob/master/resources/brain-regions-without-fma.tsv)
+
+* ontologies selected manually for NCBO Annotator
+    * acronym": "ICD10",
+"name": "International Classification of Diseases, Version 10",
+"summaryOnly": false,
+"ontologyType": "http://data.bioontology.org/ontology_types/ONTOLOGY"
+    * "acronym": "PDON",
+"name": "Parkinson's Disease Ontology",
+"ontologyType": "http://data.bioontology.org/ontology_types/ONTOLOGY"
+   * acronym": "DOID",
+"name": "Human Disease Ontology",
+"ontologyType": "http://data.bioontology.org/ontology_types/ONTOLOGY"
+  * "acronym": "ADO",
+"name": "Alzheimer's disease ontology",
+"ontologyType": "http://data.bioontology.org/ontology_types/ONTOLOGY"
+   

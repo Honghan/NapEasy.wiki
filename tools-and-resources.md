@@ -8,15 +8,15 @@
   * complementary brain regions - [here](https://github.com/Honghan/psychometric_neuroatonomy/blob/master/resources/brain-regions-without-fma.tsv)
 
 * ontologies selected manually for NCBO Annotator
-    * acronym": "ICD10",
+    * "acronym": "ICD10",
 "name": "International Classification of Diseases, Version 10"
     * "acronym": "PDON",
 "name": "Parkinson's Disease Ontology"
-   * acronym": "DOID",
+   * "acronym": "DOID",
 "name": "Human Disease Ontology"
   * "acronym": "ADO",
 "name": "Alzheimer's disease ontology"
   * "acronym": "FMA",
 "name": "Foundational Model of Anatomy"
-  * acronym": "PATO",
+  * "acronym": "PATO",
 "name": "Phenotypic Quality Ontology"

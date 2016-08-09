@@ -18,4 +18,5 @@
 "name": "Alzheimer's disease ontology"
   * "acronym": "FMA",
 "name": "Foundational Model of Anatomy"
-   
+  * acronym": "PATO",
+"name": "Phenotypic Quality Ontology"

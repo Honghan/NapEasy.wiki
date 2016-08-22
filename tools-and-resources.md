@@ -22,3 +22,10 @@
 "name": "Phenotypic Quality Ontology"
   * "acronym": "NIFSTD",
 "name": "Neuroscience Information Framework (NIF) Standard Ontology". Note: `using NIFSTD will bring in too many annotations from a large number of other ontologies. the result can be easily overwhelmed.`
+
+## pdf highlight extraction 
+install python-poppler-qt4 on ubuntu as follows
+```
+sudo apt-get update
+sudo apt-get install python-poppler-qt4
+```

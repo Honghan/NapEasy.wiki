@@ -6,7 +6,7 @@
 * Ontologies / Vocabularies
   * FMA - [http://si.washington.edu/content/accessing-fma-ontology](http://si.washington.edu/content/accessing-fma-ontology)
   * complementary brain regions - [here](https://github.com/Honghan/psychometric_neuroatonomy/blob/master/resources/brain-regions-without-fma.tsv)
-
+  * http://bioinformatics.ua.pt/software/neji/ customerisable for terms/ontologies
 * ontologies selected manually for NCBO Annotator
     * "acronym": "ICD10",
 "name": "International Classification of Diseases, Version 10"

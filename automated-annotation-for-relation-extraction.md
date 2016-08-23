@@ -4,7 +4,7 @@ The results seem to be relevant but a bit far away from meeting the requirements
 - methodology sentences: the technical detail settings
 - conclusion sentences: the findings/relations
 
-The initial rule set can be manually constructed by following [Christine's guideline](Description of Manual Curation Process - from Christine). We can further ask Christine to help construct computable rules or use machine learning approaches or combine the above two approaches.
+The initial rule set can be manually constructed by following [Christine's guideline](Curation Process). We can further ask Christine to help construct computable rules or use machine learning approaches or combine the above two approaches.
 
 ## Train NLP models for the task
 Essentially, there are two types of tasks in the NLP pipeline: 1) Named Entity Recognition and 2) Sentence Classification (Sepienta Annotation). It seems inevitable to train models for this particular project.

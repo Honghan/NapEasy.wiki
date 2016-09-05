@@ -10,3 +10,8 @@ The initial rule set can be manually constructed by following [Christine's guide
 Essentially, there are two types of tasks in the NLP pipeline: 1) Named Entity Recognition and 2) Sentence Classification (Sepienta Annotation). It seems inevitable to train models for this particular project (reasons as follows).
 - NER: a unique corpus, customised terms/ subsets of existing ontologies
 - Sentence Classification: a unique corpus, a different task
+
+## automated highlighting
+- terms + annotated entities based learning can only achieve 54% accuracy
+- POS tags + above two information on highlighted texts can only achieve up to 58% accuracy
+- the next step is to look into subtyping highlights manually to see whether different groups of highlights would help

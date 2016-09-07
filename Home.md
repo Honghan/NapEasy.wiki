@@ -9,7 +9,7 @@ Welcome to the psychometric_neuroatonomy wiki!
 - change the name of model file (e.g., stanford-english-corenlp-2016-01-10-models.jar) into stanford-parser-x.x.x-models.jar (e.g., stanford-parser-6.1.0-models.jar)
 - unzip parser zip file
 - put the jar files in unzipped parser file folder and the model jar file into your system environment variable `classpath`
-- unzip the model jar file (we will need a path of its edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz file for initialising parser instance)
+- unzip the model jar file (we will need a path of its `edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz` file for initialising parser instance)
 - now you are ready to do your parsing like the following.
 ```python
 parser = StanfordParser(

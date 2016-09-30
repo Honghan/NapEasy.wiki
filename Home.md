@@ -21,3 +21,20 @@ sentences = parser.raw_parse(s)
         for sentence in line:
             print sentence
 ```
+
+## install required libraries on centos
+- `sudo yum install gcc`
+- `sudo yum install gcc-c++`
+- `sudo yum install python-devel`
+- `sudo yum install tkinter`
+- `sudo yum -y install freetype-devel`
+- `sudo yum install numpy`
+- `sudo yum install matplotlib`
+- `sudo yum install libxslt-devel libxml2-devel`
+- `sudo yum install python-lxml`
+
+- `sudo easy_install httplib2`
+- `sudo easy_install bs4`
+- `sudo easy_install xlrd`
+- `sudo easy_install pyquery`
+- `sudo easy_install plotly`
